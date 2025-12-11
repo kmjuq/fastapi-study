@@ -1,0 +1,17 @@
+# 通用忽略
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.git/
+.gitignore
+
+# 项目专属忽略
+uv.lock.bak
+README.md
+Dockerfile
+.dockerignore
+# 若有日志/临时文件也加进来
+logs/
+tmp/
