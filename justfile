@@ -2,10 +2,13 @@ default:
   just --list
 
 run-dev:
-  uv run uvicorn main:app --reload --host "0.0.0.0" --port 8080
+  uv run uvicorn main:app --reload
 
 docker-build:
   docker build -t fastapi-study .
 
 docker-run:
-  docker run -p 8080:80 fastapi-study
+  docker run -p 8000:8000 fastapi-study
+
+docker-debug:
+  docker run -it --entrypoint /bin/sh fastapi-study

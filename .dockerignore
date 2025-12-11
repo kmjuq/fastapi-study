@@ -12,6 +12,7 @@ uv.lock.bak
 README.md
 Dockerfile
 .dockerignore
+.venv
 # 若有日志/临时文件也加进来
 logs/
 tmp/
